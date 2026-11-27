@@ -1,0 +1,2 @@
+# ER [Easy to Reach]
+ ER (Easy to Reach) is a delivery aggregator platform designed to simplify online shopping by bringing multiple delivery services together in one place. It allows users to search for products and compare prices, offers, availability, and delivery times across different platforms. ER helps users choose the best option while saving time and money. With features such as smart recommendations, price alerts, and order tracking, ER aims to provide a simple, convenient, and efficient shopping experience.
